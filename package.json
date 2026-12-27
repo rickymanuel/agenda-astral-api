@@ -1,0 +1,15 @@
+{
+  "name": "agenda-astral-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "astronomy-engine": "2.1.19"
+  },
+  "devDependencies": {
+    "wrangler": "^3"
+  }
+}

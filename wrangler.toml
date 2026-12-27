@@ -1,0 +1,14 @@
+name = "agenda-astral-api"
+main = "worker.js"
+compatibility_date = "2026-06-01"
+
+# Cron: cada 6 horas (hora UTC)
+[triggers]
+crons = ["0 */6 * * *"]
+
+# KV de eventos y publicaciones.
+# Reemplaza el texto de abajo por el ID real del KV "INFORMES"
+# (Storage & databases → Workers KV → INFORMES → copiar el ID).
+[[kv_namespaces]]
+binding = "INFORMES"
+id = "PEGA_AQUI_EL_ID_DEL_KV"
