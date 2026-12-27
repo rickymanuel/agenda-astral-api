@@ -11,4 +11,4 @@ crons = ["0 */6 * * *"]
 # (Storage & databases → Workers KV → INFORMES → copiar el ID).
 [[kv_namespaces]]
 binding = "INFORMES"
-id = "PEGA_AQUI_EL_ID_DEL_KV"
+id = "8fa70b70f5f84a019667d5f5b7cd077f"
